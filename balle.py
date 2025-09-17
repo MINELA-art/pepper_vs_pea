@@ -41,3 +41,4 @@ class balle(pygame.sprite.Sprite):
         #suppression des balles lorsqu'elles sortent de la fenetre du jeu
         if self.rect.x>700:
             self.supp_balle()
+
